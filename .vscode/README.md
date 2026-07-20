@@ -5,7 +5,7 @@ Install the extensions recommended by this workspace when Visual Studio Code pro
 Create the locked development environment from the repository root:
 
 ```shell
-pixi install
+pixi install --locked
 ```
 
 For editor language services and debugging, run **Python: Select Interpreter** and choose the interpreter inside Pixi's default environment:
@@ -16,8 +16,8 @@ For editor language services and debugging, run **Python: Select Interpreter** a
 Do not depend on that manually selected interpreter for project commands. Terminal commands, editor tasks, tests, and CI should run through `pixi run`, for example:
 
 ```shell
-pixi run check
-pixi run test
+pixi run --locked check
+pixi run --locked test
 ```
 
 ## Configuration ownership
